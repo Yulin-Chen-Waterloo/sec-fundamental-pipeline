@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data - DO NOT COMMIT
+data/raw/
+data/**/*.csv
+data/**/*.json
+data/**/*.parquet
+
+# Logs
+logs/
+*.log
+
+# OS / Editor
+Thumbs.db
+.DS_Store
+.vscode/
+
