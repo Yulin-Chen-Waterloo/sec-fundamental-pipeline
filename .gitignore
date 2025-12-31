@@ -1,19 +1,9 @@
-# Python
-__pycache__/
-*.pyc
+# Binaries / archives
+*.exe
+*.zip
 
-# Data - DO NOT COMMIT
-data/raw/
-data/**/*.csv
-data/**/*.json
-data/**/*.parquet
-
-# Logs
-logs/
-*.log
-
-# OS / Editor
-Thumbs.db
-.DS_Store
-.vscode/
+# Output / reports
+out/
+*.csv
+*.json
 

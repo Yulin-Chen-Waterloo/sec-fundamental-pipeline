@@ -1,0 +1,12 @@
+2025-12-30 22:24:09 | INFO | Stage 1 starting
+2025-12-30 22:24:09 | INFO | Output dir: C:\Users\28596\Downloads\day_testing\csv-main\csv-main\data
+2025-12-30 22:24:09 | INFO | Tickers: ['AAPL', 'MSFT', 'NVDA', 'BRK-B']
+2025-12-30 22:24:09 | INFO | Fetching SEC ticker<->CIK map...
+2025-12-30 22:24:10 | INFO | Loaded CIK map size: 10314
+2025-12-30 22:24:12 | INFO | [OK] AAPL cik=320193 sec_ok=True price_ok=True filings=0 errors=
+2025-12-30 22:24:14 | INFO | [OK] MSFT cik=789019 sec_ok=True price_ok=True filings=0 errors=
+2025-12-30 22:24:15 | INFO | [OK] NVDA cik=1045810 sec_ok=True price_ok=True filings=0 errors=
+2025-12-30 22:24:17 | INFO | [OK] BRK-B cik=1067983 sec_ok=True price_ok=True filings=0 errors=
+2025-12-30 22:24:17 | INFO | Stage 1 done.
+2025-12-30 22:24:17 | INFO | Index CSV: C:\Users\28596\Downloads\day_testing\csv-main\csv-main\data\derived\company_index.csv
+2025-12-30 22:24:17 | INFO | Report JSON: C:\Users\28596\Downloads\day_testing\csv-main\csv-main\data\derived\fetch_report.json
